@@ -1,1 +1,7 @@
+# What is settlement generation in Minecraft?
+Settlement generation is the automatic creation of villages, towns, and cities in Minecraft. You could imagine these as places people would work, play, and live out their lives. Settlements are collections of structures. Good settlements contain several attributes which make them memorable. They are as follows:
+- The structures form a cohesive narrative for the overall settlementFor example, a single "villager" might live in his/her house and work in the butcher shop. These two structures, when taken relative to one another, can describe the story of this villager's life. 
+- Settlements also contain roads and walkways, allowing people to travel from one place to another. 
+- Settlements are adaptable to the environment they are in. For example, a settlement build in the hot desert sands might contain buildings fashioned from clay and sandstone, whereas a settlement built near the side of a mountain will be molded by granite and stone.
+
 You can create a generator for the **Settlement Generation** track of the MC-AI competition just by creating a python file.
