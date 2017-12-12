@@ -14,6 +14,7 @@ To quote the [MCEdit Wikipage](https://github.com/mcedit/mcedit/wiki/What-is-MCE
 - fill blackened areas with light
 - find bugs!"
 
+## Why we like it
 We find MCEdit to be the perfect environment for exploring AI generative techniques within a Minecraft world (without having to worry about hooking an agent up into the actual game itself).
 
 # How to get MCEdit
