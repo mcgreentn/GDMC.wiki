@@ -1,0 +1,1 @@
+You can create a Settlement Generator by creating a python file filter for MCEdit
