@@ -1,0 +1,1 @@
+You can create a generator for the **Settlement Generation** track of the MC-AI competition just by creating a python file.
