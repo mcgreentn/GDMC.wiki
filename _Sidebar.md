@@ -1,1 +1,1 @@
--[MCAI Competition]
+-[MCAI Competition](https://github.com/mcgreentn/MCAI/wiki/Competition-Overview)
