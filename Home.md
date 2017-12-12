@@ -1,4 +1,4 @@
-Welcome to the MCAI wiki!
+Welcome to the MCAI wiki! This has everything you need to know to create a competitor in any MCAI competition tracks
 ## Table of Contents:
 - [MCAI Competition](https://github.com/mcgreentn/MCAI/wiki/Competition-Overview)
   - [MCEdit Overview](https://github.com/mcgreentn/MCAI/wiki/MCEdit-Overview)
