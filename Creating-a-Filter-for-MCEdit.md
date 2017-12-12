@@ -6,10 +6,15 @@ A filter file is just a python file placed within the filter folder of MCEdit. O
 Filters can take user input (which can be any kind of object) if they contain an input dictionary. It should look somewhat like this:
 
 `inputs = (
+
 		("Name_Of_Filter", "label"),
+
 		("Material1:", alphaMaterials.StoneBricks),
+
 		("Density:", (10, 1, 100)),
+
 		("Chance:", 10),
+
 )`
 
 The first entry in the inputs dictionary is just a label, which will be displayed in MCEdit at the top of the filter UI. The 'Material1' entry will allow the user to specify a type of material, with the default being alphaMaterials.StoneBricks. The third entry allows the user to specify an integer value with a default of 10, a minimum of 1, and a maximum of 100. The fourth and final entry is simply an integer input with no restrictions.
