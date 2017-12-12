@@ -1,2 +1,2 @@
 - [MCAI Competition](https://github.com/mcgreentn/MCAI/wiki/Competition-Overview)
- - [Creating a Settlement Generator](https://github.com/mcgreentn/MCAI/wiki/Creating-Settlement-Generators)
+  - [Creating a Settlement Generator](https://github.com/mcgreentn/MCAI/wiki/Creating-Settlement-Generators)
