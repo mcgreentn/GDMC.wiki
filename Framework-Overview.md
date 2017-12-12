@@ -1,0 +1,2 @@
+## MCAI Competition (and mcedit)
+MCAI is a competition designed to explore new possibilities in the realm of 3-dimensional world generation. Currently, the competition only has one track: [Settlement Generation]
