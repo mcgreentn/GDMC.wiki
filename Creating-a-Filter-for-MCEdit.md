@@ -21,6 +21,6 @@ The first entry in the inputs dictionary is just a label, which will be displaye
 
 All filters must have a perform function, which takes three parameters. It should look like this
 
-`def perform(level, box, inputs)`
+`def perform(level, box, options)`
 
-The _level_ parameter is the entirety of the loaded Minecraft world. This object will allow you to query any loaded block in the world. Within MCEdit, filters are run on defined user-selected boxes in the world (in otherwords, a subspace of the entire level). The _box_ parameter holds this object, which allows you to query any block within this space. The _inputs_ parameter is a dictionary of user input variables.
+The _level_ parameter is the entirety of the loaded Minecraft world. This object will allow you to query any loaded block in the world. Within MCEdit, filters are run on defined user-selected boxes in the world (in otherwords, a subspace of the entire level). The _box_ parameter holds this object, which allows you to query any block within this space. The _options_ parameter is a dictionary of user input variables, identical to the _inputs_ variable described above.
