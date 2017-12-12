@@ -3,6 +3,7 @@
 # The Filter file
 A filter file is just a python file placed within the filter folder of MCEdit. On Windows, this folder is found in the same level of the mcedit.exe file. On Mac, open the application folder, go to /Content/Resources (check me!).
 
+## User Input
 Filters can take user input (which can be any kind of object) if they contain an **input dictionary**. It should look somewhat like this:
 
 - `inputs = (
@@ -14,6 +15,7 @@ Filters can take user input (which can be any kind of object) if they contain an
 
 The first entry in the inputs dictionary is just a label, which will be displayed in MCEdit at the top of the filter UI. The 'Material1' entry will allow the user to specify a type of material, with the default being alphaMaterials.StoneBricks. The third entry allows the user to specify an integer value with a default of 10, a minimum of 1, and a maximum of 100. The fourth and final entry is simply an integer input with no restrictions.
 
+## The Perform Function
 All filters must have a **perform function**, which is called anytime the filter is called in MCEdit. You can pretty much do anything you want in this function including but not limited to: calling other functions, File I/O, training, testing, building/destroying, evolving, etc. The perform function takes three parameters and looks like this:
 
 - `def perform(level, box, options)`
