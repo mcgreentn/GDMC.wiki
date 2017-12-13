@@ -1,9 +1,9 @@
 This generator can be found within the folder titled "stock-filters" and is called "**CellularAutomataExample.py**"
 
 ## Binary Space Partioning
-The cellular automata generator is a relatively simple generator. Given a cubic space, it partitions out space recursively until it reaches a set minimum area size. It then creates fences around these subspaces, designating **yards**.
+The cellular automata generator is a relatively simple generator. Given a cubic space, it uses binary partitioning to recursively create subspaces until it reaches a set minimum area size. It then creates fences around these subspaces, designating them as **yards**.
 
-**Yards** determine the area within a single structure may be built. A structure may be built anywhere in its yard, but it may not have any part be built outside of its yard or on the yard boundary.
+**Yards** determine the area within which a single structure may be built. A structure may be built anywhere in its yard, but it may not have any part be built outside of its yard or on the yard boundary.
 
 ## Structure Generation
 **Structures** are built following a simple constructive approach. First, a **Floor** space is selected, which determines the overall x and z dimensions of the house (width and depth). Next, **Pillars** are built at the corners of this dimensional space. These pillars are given a random height between 5 and 10.
