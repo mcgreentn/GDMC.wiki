@@ -1,7 +1,7 @@
 **Filters** are python files for MCEdit that, when used, run commands on the given Minecraft world. We failed to find a good text tutorial for filter creation so we have decided to write one here with explicit documentation. If there is one out there, that we failed to find, please contact us and we will add a link to this page!
 
 # The Filter file
-A filter file is just a python file placed within the filter folder of MCEdit. On Windows, this folder is found in the same level of the mcedit.exe file. On Mac, open the application folder, go to /Content/Resources (check me!).
+A filter file is just a python file placed within the stock-filters folder contained within the root directory of this repo. It has two main requirements, which are described in the following two sections.
 
 ## User Input
 Filters can take user input (which can be any kind of object) if they contain an **input dictionary**. It should look somewhat like this:
