@@ -44,10 +44,9 @@ _From the official mcedit wiki page:_
 `apt-get install python-opengl python-pygame python-yaml python-numpy`
 "
 
+If everything was installed correctly, you should now be able to run MCEdit with `python mcedit.py`.
+
 ## Windows only section
 You will also need to install the pypiwin32 package with
 `pip install pypiwin32`
 
-
-
-If everything was installed correctly, you should now be able to run MCEdit with `python mcedit.py`.
