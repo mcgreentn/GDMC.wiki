@@ -46,7 +46,16 @@ _From the official mcedit wiki page:_
 
 If everything was installed correctly, you should now be able to run MCEdit with `python mcedit.py`.
 
+**_IMPORTANT NOTE: mcedit MUST be run with python2.7! It will not work with python 3!_**
+
 ## Windows only section
 You will also need to install the pypiwin32 package with
 `pip install pypiwin32`
 
+## Mac only section
+If you are getting a _**ValueError: unknown locale: UTF-8 in Python **_, edit your bash profile and add these two lines:
+
+`export LC_ALL=en_US.UTF-8`
+`export LANG=en_US.UTF-8`
+
+Then remember to reload your profile.
