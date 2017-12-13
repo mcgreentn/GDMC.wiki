@@ -8,7 +8,7 @@ Filters can take user input (which can be any kind of object) if they contain an
 
 - `inputs = (
 		("Name_Of_Filter", "label"),
-		("Material1:", alphaMaterials.StoneBricks),
+		("Material1", alphaMaterials.StoneBricks),
 		("Density:", (10, 1, 100)),
 		("Chance:", 10),
 )`
