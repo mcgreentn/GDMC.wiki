@@ -19,10 +19,5 @@ To quote the [MCEdit Wikipage](https://github.com/mcedit/mcedit/wiki/What-is-MCE
 We find MCEdit to be the perfect environment for exploring AI generative techniques within a Minecraft world (without having to worry about hooking an agent up into the actual game itself). Using the "Filter" plugin system included in MCEdit, you can easily write python scripts that can access and manipulate a Minecraft map file with little-to-no overhead. If you don't believe us, head over to the [examples] page to see for yourself.
 
 # How to get it?
-Head over to the [download page](https://www.mcedit-unified.net/) and you will find a packaged version for Windows and Mac OS X. Simply download the zip, extract it to a folder of your choice and run "mcedit.exe" on Windows and "MCEdit.app" on OS X.
-
-If you are on Linux, currently you will need to run from source.
-
-For the Windows version, you may need the Visual C++ Runtime 2008, which can be found [here](https://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=29).
-
+Follow the directions titled **First Steps** on the [Framework](https://github.com/mcgreentn/MCAI/wiki/Competition-Overview) page!
 
