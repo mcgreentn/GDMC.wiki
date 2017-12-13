@@ -4,5 +4,5 @@
     - [Creating a Filter for MCEdit](https://github.com/mcgreentn/MCAI/wiki/Creating-a-Filter-for-MCEdit)
     - [The MCEdit API Page](https://www.mcedit-unified.net/docs/index.html)
   - [Settlement Generation](https://github.com/mcgreentn/MCAI/wiki/Settlement-Generation)
-    - [Sample Cellular Automata Generator](https://github.com/mcgreentn/MCAI/wiki/Sample-Cellular-Automata-Generator)
+    - [Sample Cellular Automata Settlement Generathttps://github.com/mcgreentn/MCAI/wiki/Sample-Cellular-Automata-Settlement-Generator)
   - [Utility Package](https://github.com/mcgreentn/MCAI/wiki/Utilities)
