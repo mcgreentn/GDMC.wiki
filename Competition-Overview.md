@@ -56,6 +56,7 @@ You will also need to install the pypiwin32 package with
 If you are getting a _**ValueError: unknown locale: UTF-8 in Python **_, edit your bash profile and add these two lines:
 
 `export LC_ALL=en_US.UTF-8`
+
 `export LANG=en_US.UTF-8`
 
 Then remember to reload your profile.
