@@ -14,27 +14,27 @@ To clone, use the recursive option of the clone command:
 
 After cloning to your computer, there are a few packages you will need to install. We recommend setting up and activating a [virtualenv](https://pypi.python.org/pypi/virtualenv), which will allow you to simplify development by creating an isolated and barebones Python environment. Anything you install while in virtualenv is active will not affect your system-wide Python installation. MCAI uses _**python 2.7**_, so you will need that version of python on your machine.Here's how to install and set up virtualenv:
 
-`
-cd MCAI
+`cd MCAI`
 
-pip install virtualenv
+`pip install virtualenv`
 
-virtualenv --python=path/to/python27/file ENV
+`virtualenv --python=path/to/python27/file ENV`
 
-ENV/bin/activate
-`
+`ENV/bin/activate`
 
 (Note if you are on Windows, activate your new ENV by typing `ENV\Scripts\activate` instead!)
 
 ## Installing packages
 You will need PyOpenGL, numpy, pygame, and pyyaml to run mcedit. Install them inside your virtualenv by running:
 
-`
-pip install PyOpenGL
-pip install numpy
-pip install pygame
-pip install pyyaml
-`
+`pip install PyOpenGL`
+
+`pip install numpy`
+
+`pip install pygame`
+
+`pip install pyyaml`
+
 ## Windows only section
 You will also need to install the pypiwin32 package with
 `pip install pypiwin32`
