@@ -3,3 +3,5 @@ Filters are commands that MCEdit can run to manipulate the Minecraft World. Play
 All filters are located in the MCEdit root directory's "stock-filters" folder. If you want to create your own filter, _you must put it in this folder for MCEdit to see it_. More information on creating filters can be found on the [Creating a Filter for MCEdit](https://github.com/mcgreentn/MCAI/wiki/Creating-a-Filter-for-MCEdit) page.
 
 One of the biggest MCEdit filter programmers by far is [Adrian Brightmoore](http://www.brightmoore.net/mcedit-filters-1) who was created hundreds of filters and shared them for public use. If you are interested in learning more, visit his website, or search his [youtube channel](https://www.youtube.com/user/abrightmoore).
+
+A few other filter programmers of note are [SethBling](https://www.dropbox.com/sh/vu5nlh16s1d7nv1/AACW0eTWwLoB79V0ChxxcGtEa/Filters?dl=0) and [TexelElf](http://elemanser.com/filters.html) who have some good examples of filters on their websites.
