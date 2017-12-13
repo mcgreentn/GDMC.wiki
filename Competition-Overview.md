@@ -11,13 +11,29 @@ The first thing you need to do is clone this repo to get the latest version of t
 To clone, use the recursive option of the clone command:
 `git clone --recursive https://github.com/mcgreentn/MCAI`
 
-After cloning to your computer, there are a few packages you will need to install. We recommend setting up and activating a [virtualenv](https://pypi.python.org/pypi/virtualenv), which will allow you to simplify development by creating an isolated and barebones Python environment. Anything you install while in virtualenv is active will not affect your system-wide Python installation. Here's how to install and set up virtualenv:
+After cloning to your computer, there are a few packages you will need to install. We recommend setting up and activating a [virtualenv](https://pypi.python.org/pypi/virtualenv), which will allow you to simplify development by creating an isolated and barebones Python environment. Anything you install while in virtualenv is active will not affect your system-wide Python installation. MCAI uses _**python 2.7**_, so you will need that version of python on your machine.Here's how to install and set up virtualenv:
 
 `
 cd MCAI
 pip install virtualenv
-virtualenv ENV
+virtualenv --python=path/to/python27/file ENV
 . ENV/bin/activate
 `
 
-(Note if you are on Windows, activate your new ENV by running `./ENV/Scripts/activate` instead!)
+(Note if you are on Windows, activate your new ENV by typing `ENV\Scripts\activate` instead!)
+
+## Installing packages
+You will need PyOpenGL, numpy, pygame, and pyyaml to run mcedit. Install them inside your virtualenv by running:
+
+`
+pip install PyOpenGL
+pip install numpy
+pip install pygame
+pip install pyyaml
+`
+
+(From the official mcedit wiki page:
+"Ubuntu Linux users can install the following packages via apt-get to grab all the dependencies easily and install them into the system python. This also downloads all libraries required to build these modules using pip install
+`apt-get install python-opengl python-pygame python-yaml python-numpy
+`)
+"
