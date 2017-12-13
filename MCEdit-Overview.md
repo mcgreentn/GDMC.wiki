@@ -21,3 +21,5 @@ We find MCEdit to be the perfect environment for exploring AI generative techniq
 # How to get it?
 Follow the directions titled **First Steps** on the [Framework](https://github.com/mcgreentn/MCAI/wiki/Competition-Overview) page!
 
+# Other important information
+MCEdit has [its own API page](https://www.mcedit-unified.net/docs/index.html) which explains a lot of its inner methods and functionality. Check it out for detailed function and class explanations.
