@@ -1,3 +1,5 @@
+This generator can be found within the folder titled "stock-filters" and is called "**CellularAutomataExample.py**"
+
 The cellular automata generator is a relatively simple generator. Given a cubic space, it partitions out space recursively until it reaches a set minimum area size. It then creates fences around these subspaces, designating **yards**.
 
 **Yards** determine the area within a single structure may be built. A structure may be built anywhere in its yard, but it may not have any part be built outside of its yard or on the yard boundary.
