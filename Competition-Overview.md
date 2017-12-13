@@ -35,13 +35,15 @@ You will need PyOpenGL, numpy, pygame, and pyyaml to run mcedit. Install them in
 
 `pip install pyyaml`
 
+_From the official mcedit wiki page:_
+"Ubuntu Linux users can install the following packages via apt-get to grab all the dependencies easily and install them into the system python. This also downloads all libraries required to build these modules using pip install
+`apt-get install python-opengl python-pygame python-yaml python-numpy`
+"
+
 ## Windows only section
 You will also need to install the pypiwin32 package with
 `pip install pypiwin32`
 
-(From the official mcedit wiki page:
-"Ubuntu Linux users can install the following packages via apt-get to grab all the dependencies easily and install them into the system python. This also downloads all libraries required to build these modules using pip install
-`apt-get install python-opengl python-pygame python-yaml python-numpy`)
-"
+
 
 If everything was installed correctly, you should now be able to run MCEdit with `python mcedit.py`.
