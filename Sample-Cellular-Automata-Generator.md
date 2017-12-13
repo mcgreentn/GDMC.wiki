@@ -17,3 +17,6 @@ for every block in a single wall:
 After running for several generations, the generator then places a wall in the world based on the generated matrix.
 
 **Ceilings** are created by finding the wall height and placing a "shelf" of blocks on top of it, completely filling in space between all pillars.
+
+## Limitations
+It is important for us to note that this generator does not take terrain height differences into account. In fact, when used on an uneven surface, the resulting settlement looks wacky at best, if not downright uninhabitable. We recommend only using this as a starting point and a way to learn the framework. It is most certainly not the best/only way to generate settlements.
