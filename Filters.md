@@ -1,4 +1,4 @@
-Filters are commands that MCEdit can run to manipulate the Minecraft World. Players, designers, and programmers can use them to add functionality to MCEdit (as well as programmatically change their respective world in the Minecraft game).
+Filters are commands that MCEdit can run to manipulate the Minecraft World. Players, designers, and programmers can use them to add functionality to MCEdit (as well as programmatically change their respective world in the Minecraft game). They can be used to do almost anything in the world, from flooding an entire area with water, to constructing volcanoes and enormous trees, to searching for all the stone blocks in a section of earth and changing them into gold ore.
 
 All filters are located in the MCEdit root directory's "stock-filters" folder. If you want to create your own filter, _you must put it in this folder for MCEdit to see it_.
 
