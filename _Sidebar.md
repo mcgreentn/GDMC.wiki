@@ -1,4 +1,4 @@
-- [MCAI Framework](https://github.com/mcgreentn/MCAI/wiki/MCAI-Framework)
+- [The MCAI Framework](https://github.com/mcgreentn/MCAI/wiki/The-MCAI-Framework)
   - [MCEdit Overview](https://github.com/mcgreentn/MCAI/wiki/MCEdit-Overview)
     - [Filters](https://github.com/mcgreentn/MCAI/wiki/Filters)
     - [Creating a Filter for MCEdit](https://github.com/mcgreentn/MCAI/wiki/Creating-a-Filter-for-MCEdit)
