@@ -1,4 +1,4 @@
-- [MCAI Competition](https://github.com/mcgreentn/MCAI/wiki/Competition-Overview)
+- [MCAI Framework](https://github.com/mcgreentn/MCAI/wiki/Framework-Overview)
   - [MCEdit Overview](https://github.com/mcgreentn/MCAI/wiki/MCEdit-Overview)
     - [Filters](https://github.com/mcgreentn/MCAI/wiki/Filters)
     - [Creating a Filter for MCEdit](https://github.com/mcgreentn/MCAI/wiki/Creating-a-Filter-for-MCEdit)
