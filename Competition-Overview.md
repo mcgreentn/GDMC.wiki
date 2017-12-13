@@ -5,6 +5,7 @@ If you are interested in participating, check out the section titled [MCEdit Ove
 
 If you want to learn how to make an MCEdit filter (which you submit to the competition for judging), head on over to our [Creating a Filter for MCEdit](https://github.com/mcgreentn/MCAI/wiki/Creating-a-Filter-for-MCEdit) section, which will teach you the basics of MCEdit filters.
 
+The following section was written by Michael C. Green (mcgreentn) which will help everyone set up the framework on their personal machine.
 ## First steps
 The first thing you need to do is clone this repo to get the latest version of the MCAI Framework. This is an adapted version of the MCEdit-1 repository found here (link to repo), with some extra functionality we added in.
 
@@ -31,6 +32,9 @@ pip install numpy
 pip install pygame
 pip install pyyaml
 `
+## Windows only section
+You will also need to install the pypiwin32 package with
+`pip install pypiwin32`
 
 (From the official mcedit wiki page:
 "Ubuntu Linux users can install the following packages via apt-get to grab all the dependencies easily and install them into the system python. This also downloads all libraries required to build these modules using pip install
