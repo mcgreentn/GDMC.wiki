@@ -34,6 +34,7 @@ pip install pyyaml
 
 (From the official mcedit wiki page:
 "Ubuntu Linux users can install the following packages via apt-get to grab all the dependencies easily and install them into the system python. This also downloads all libraries required to build these modules using pip install
-`apt-get install python-opengl python-pygame python-yaml python-numpy
-`)
+`apt-get install python-opengl python-pygame python-yaml python-numpy`)
 "
+
+If everything was installed correctly, you should now be able to run MCEdit with `python mcedit.py`.
