@@ -1,0 +1,1 @@
+In our modified framework version of MCEdit, we added a few utility libraries to make it easier to query information from the Minecraft world. On this page, we will describe these functions in detail.
