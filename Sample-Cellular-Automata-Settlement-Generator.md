@@ -1,4 +1,4 @@
-This generator can be found within the folder titled "stock-filters" and is called "**CellularAutomataExample.py**"
+This generator can be found within the folder titled "stock-filters" and is called "**CASG_Example.py**"
 
 ## Binary Space Partioning
 The cellular automata generator is a relatively simple generator. Given a cubic space, it uses binary partitioning to recursively create subspaces until it reaches a set minimum area size. It then creates fences around these subspaces, designating them as **yards**.
