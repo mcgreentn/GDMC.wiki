@@ -16,9 +16,12 @@ After cloning to your computer, there are a few packages you will need to instal
 
 `
 cd MCAI
+
 pip install virtualenv
+
 virtualenv --python=path/to/python27/file ENV
-. ENV/bin/activate
+
+ENV/bin/activate
 `
 
 (Note if you are on Windows, activate your new ENV by typing `ENV\Scripts\activate` instead!)
