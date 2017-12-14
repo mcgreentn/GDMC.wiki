@@ -6,4 +6,4 @@
     - [The MCEdit API Page](https://www.mcedit-unified.net/docs/index.html)
   - [Settlement Generation](https://github.com/mcgreentn/MCAI/wiki/Settlement-Generation)
     - [Sample Cellular Automata Settlement Generator](https://github.com/mcgreentn/MCAI/wiki/Sample-Cellular-Automata-Settlement-Generator)
-  - [Utility Package](https://github.com/mcgreentn/MCAI/wiki/Utilities)
+  - [Utility Package](https://github.com/mcgreentn/MCAI/wiki/Utility-Functions-Module)
