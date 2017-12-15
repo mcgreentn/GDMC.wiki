@@ -18,6 +18,13 @@ Sets the block given at the given x y z coordinate to the input block type and s
 
 **def setBlockToGround(level, (block, data), x, y, z, ymin):**
 
+At the given x y z coordinate, this function proceeds to iterate down the y dimension and set each block to the input block type ID and subtype ID until it either reaches the given ymin value or else finds a non-empty block.
+
+For example
+
+`setBlockToGround(level, (4, 0), 0, 75, 0, 50)`
+
+will set locks located at (0,75,0) to (0, 50, 0) to cobble stone until it reaches y = 50 or a non-empty block.
 
 **def getBoxSize(box):**
 
