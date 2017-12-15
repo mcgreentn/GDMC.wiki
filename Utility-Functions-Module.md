@@ -42,7 +42,7 @@ These functions are for squashing the 3D matrix representation of Minecraft into
 
 ### def treeMap(level, box):
 
-returns a 2d matrix mapping the locations of any trees. Essentially squashes the 3d representation of a Minecraft box into a 2d map without a y dimension. Anywhere a wood block is detected, the respective x z coordinate in the matrix will reflect that.
+Returns a 2d matrix mapping the locations of any trees. Essentially squashes the 3d representation of a Minecraft box into a 2d map without a y dimension. Anywhere a wood block is detected, the respective x z coordinate in the matrix will reflect that.
 
 ## 3D Math Functions
 These functions concern mathematical helper functions, like calculating 3D box dimensions and raycasting between 2 points
