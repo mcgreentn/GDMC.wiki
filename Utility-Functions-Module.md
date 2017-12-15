@@ -29,4 +29,8 @@ will set locks located at (0,75,0) to (0, 50, 0) to cobble stone until it reache
 
 **def getBoxSize(box):**
 
+Calcluates the size of the box in each dimension, returning a tuple with this data.
+
 **def raytrace((x1, y1, z1), (x2, y2, z2)):**
+
+Calculates and returns the raytrace between two given coordinates (x1, y1, z1) and (x2, y2, z2)
