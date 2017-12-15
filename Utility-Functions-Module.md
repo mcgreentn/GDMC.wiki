@@ -26,6 +26,17 @@ For example
 `setBlockToGround(level, (4, 0), 0, 75, 0, 50)`
 
 will set locks located at (0,75,0) to (0, 50, 0) to cobblestone until it reaches y = 50 or a non-empty block.
+
+### def drillDown(level, x, z, miny, maxy):
+
+Given a box and an x z coordinate, this function proceeds to drill down a y-column from maxy to miny and return a list containing every block in the column
+
+For example
+
+`drillDown(level, 10,5, 15, 25)` 
+
+will return a list of blocks from (10, 25, 0) until (10, 15, 0)
+
 ## Mapping Functions
 These functions are for squashing the 3D matrix representation of Minecraft into a 2D, top-down array. They include heightmap functions, tree and foliage map functions, and more
 
