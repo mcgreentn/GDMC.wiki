@@ -3,7 +3,7 @@ In our modified framework version of MCEdit, we added a utilityFunctions module 
 ## Manipulating Block Functions
 The methods are primarily concerned with the changing of minecraft blocks
 
-**def setBlock(level, (block, data), x, y, z):**
+### def setBlock(level, (block, data), x, y, z):
 
 Sets the block at the given x y z coordinate to the input block type and subtype ID.
 
@@ -13,11 +13,11 @@ For example
 
 will set the block located at the coordinate (0,0,0) to cobblestone. 
 
-**def setBlockIfEmpty(level, (block, data), x, y, z):**
+### def setBlockIfEmpty(level, (block, data), x, y, z):
 
 Sets the block given at the given x y z coordinate to the input block type and subtype ID's if the block at x y z is empty
 
-**def setBlockToGround(level, (block, data), x, y, z, ymin):**
+### def setBlockToGround(level, (block, data), x, y, z, ymin):
 
 At the given x y z coordinate, this function proceeds to iterate down the y dimension and set each block to the input block type ID and subtype ID until it either reaches the given ymin value or else finds a non-empty block.
 
@@ -27,11 +27,11 @@ For example
 
 will set locks located at (0,75,0) to (0, 50, 0) to cobblestone until it reaches y = 50 or a non-empty block.
 
-## 3d Math Functions
-**def getBoxSize(box):**
+## 3D Math Functions
+### def getBoxSize(box):
 
 Calcluates the size of the box in each dimension, returning a tuple with this data.
 
-**def raytrace((x1, y1, z1), (x2, y2, z2)):**
+### def raytrace((x1, y1, z1), (x2, y2, z2)):**
 
 Calculates and returns the raytrace between two given coordinates (x1, y1, z1) and (x2, y2, z2)
