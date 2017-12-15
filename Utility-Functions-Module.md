@@ -27,6 +27,7 @@ For example
 
 will set locks located at (0,75,0) to (0, 50, 0) to cobble stone until it reaches y = 50 or a non-empty block.
 
+## 3d Math Functions
 **def getBoxSize(box):**
 
 Calcluates the size of the box in each dimension, returning a tuple with this data.
