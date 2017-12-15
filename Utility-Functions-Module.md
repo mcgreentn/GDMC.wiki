@@ -1,6 +1,6 @@
 In our modified framework version of MCEdit, we added a utilityFunctions module to make it easier to query information from the Minecraft world. On this page, we will describe functions from this module in detail.
 
-## Manipulating Block Functions
+## Manipulation and Query Block Functions
 The methods are primarily concerned with the manipulation of Minecraft blocks, i.e. changing empty space into solid blocks
 
 ### def setBlock(level, (block, data), x, y, z):
