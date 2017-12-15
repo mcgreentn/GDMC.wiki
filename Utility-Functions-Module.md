@@ -19,7 +19,7 @@ Sets the block given at the given x y z coordinate to the input block type and s
 
 ### def setBlockToGround(level, (block, data), x, y, z, ymin):
 
-At the given x y z coordinate, this function proceeds to iterate down the y dimension and set each block to the input block type ID and subtype ID until it either reaches the given ymin value or else finds a non-empty block.
+At the given x y z coordinate, this function proceeds to iterate down the y dimension and set each block to the input block type ID and subtype ID if the block is empty until it reaches the given ymin value.
 
 For example
 
