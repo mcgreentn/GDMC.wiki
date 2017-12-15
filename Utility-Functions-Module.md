@@ -5,7 +5,8 @@ The methods are primarily concerned with the changing of minecraft blocks
 
 **def setBlock(level, (block, data), x, y, z):**
 
-Sets the block at the given x y z coordinate to the input block type and subtype ID's
+Sets the block at the given x y z coordinate to the input block type and subtype ID.
+
 For example
 
 `setBlock(level, (4, 0), 0, 0, 0)`
