@@ -27,6 +27,7 @@ For example
 
 will set locks located at (0,75,0) to (0, 50, 0) to cobblestone until it reaches y = 50 or a non-empty block.
 ## Mapping Functions
+These functions are for squashing the 3D matrix representation of Minecraft into a 2D, top-down array. They include heightmap functions, tree and foliage map functions, and more
 
 
 ## 3D Math Functions
