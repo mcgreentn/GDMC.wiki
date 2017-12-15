@@ -25,7 +25,7 @@ For example
 
 `setBlockToGround(level, (4, 0), 0, 75, 0, 50)`
 
-will set locks located at (0,75,0) to (0, 50, 0) to cobble stone until it reaches y = 50 or a non-empty block.
+will set locks located at (0,75,0) to (0, 50, 0) to cobblestone until it reaches y = 50 or a non-empty block.
 
 ## 3d Math Functions
 **def getBoxSize(box):**
