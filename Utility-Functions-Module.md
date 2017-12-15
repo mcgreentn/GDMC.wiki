@@ -1,7 +1,7 @@
 In our modified framework version of MCEdit, we added a utilityFunctions module to make it easier to query information from the Minecraft world. On this page, we will describe functions from this module in detail.
 
 ## Manipulating Block Functions
-The methods are primarily concerned with the changing of minecraft blocks
+The methods are primarily concerned with the manipulation of Minecraft blocks, i.e. changing empty space into solid blocks
 
 ### def setBlock(level, (block, data), x, y, z):
 
@@ -26,8 +26,11 @@ For example
 `setBlockToGround(level, (4, 0), 0, 75, 0, 50)`
 
 will set locks located at (0,75,0) to (0, 50, 0) to cobblestone until it reaches y = 50 or a non-empty block.
+## Mapping Functions
+
 
 ## 3D Math Functions
+These functions concern mathematical helper functions, like calculating 3D box dimensions and raycasting between 2 points
 ### def getBoxSize(box):
 
 Calcluates the size of the box in each dimension, returning a tuple with this data.
