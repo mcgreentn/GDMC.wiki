@@ -34,4 +34,4 @@ Calcluates the size of the box in each dimension, returning a tuple with this da
 
 ### def raytrace((x1, y1, z1), (x2, y2, z2)):
 
-Calculates the ray-trace line between two given coordinates (x1, y1, z1) and (x2, y2, z2) using the Bresenham 3D algorithm. Returns a list of points which intersected in the direct line between these two points.
+Calculates the ray-trace line between two given coordinates (x1, y1, z1) and (x2, y2, z2) using the Bresenham 3D algorithm. Returns a list of points which intersected with the straight line between these two points.
