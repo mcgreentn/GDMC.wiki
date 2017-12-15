@@ -1,4 +1,4 @@
-In our modified framework version of MCEdit, we added a few utility libraries to make it easier to query information from the Minecraft world. On this page, we will describe these functions in detail.
+In our modified framework version of MCEdit, we added a utilityFunctions module to make it easier to query information from the Minecraft world. On this page, we will describe these functions in detail.
 
 ## Manipulating Block Functions
 The methods are primarily concerned with the changing of minecraft blocks
