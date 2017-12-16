@@ -12,7 +12,7 @@ Once you enter a world, you'll see it much as you would if you were playing it i
 
 ## The Toolbar
 
-###1: Select Tool: 
+### 1: Select Tool: 
 This allows you to select subregions of the world, by clicking and dragging across the screen. You can also use the three nudge buttons in the bottom center of the screen to change the selection box size and position. Left click holding and using wasd changes it a little, right click holding changes it a lot. On the left side, you can modify the way your select tool works
  - Nudge: works like the center nudge tool, except it moves over the selected blocks
  - Deselect: clears the current selection
