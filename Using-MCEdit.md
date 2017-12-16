@@ -12,7 +12,8 @@ Once you enter a world, you'll see it much as you would if you were playing it i
 
 ## The Toolbar
 
-1: Select Tool: This allows you to select subregions of the world, by clicking and dragging across the screen. You can also use the three nudge buttons in the bottom center of the screen to change the selection box size and position. Left click holding and using wasd changes it a little, right click holding changes it a lot. On the left side, you can modify the way your select tool works
+###1: Select Tool: 
+This allows you to select subregions of the world, by clicking and dragging across the screen. You can also use the three nudge buttons in the bottom center of the screen to change the selection box size and position. Left click holding and using wasd changes it a little, right click holding changes it a lot. On the left side, you can modify the way your select tool works
  - Nudge: works like the center nudge tool, except it moves over the selected blocks
  - Deselect: clears the current selection
  - Select Chunks: completely selects all chunks that your selection touches, from bottom to top
@@ -21,8 +22,11 @@ Once you enter a world, you'll see it much as you would if you were playing it i
  - Cut, Copy, and Paste: work a lot like you'd expect them
  - Export: saves this selection box to a schematics file, which allows you to share it between worlds
 
-2: Brush Tool: Allows you to rapidly place blocks in the world. Using the fill function allows you to *really* rapidly place blocks in the world.
+### 2: Brush Tool:
+Allows you to rapidly place blocks in the world. Using the fill function allows you to *really* rapidly place blocks in the world.
 
-3. Clone: Clones the selected chunk. You can place it by using paste.
+### 3. Clone:
+Clones the selected chunk. You can place it by using paste.
 
-4. [Filters](https://github.com/mcgreentn/MCAI/wiki/Filters): These are covered more in detail on the Filters wiki page. These custom-made scripts allow us to run code on top of the Minecraft world to do a variety of things, like rapidly build forests, carve out oceans, or procedurally build cities. To use one, simply select one of the filters, then fill in the given parameters however you wish. 
+### 4. [Filters](https://github.com/mcgreentn/MCAI/wiki/Filters):
+These are covered more in detail on the Filters wiki page. These custom-made scripts allow us to run code on top of the Minecraft world to do a variety of things, like rapidly build forests, carve out oceans, or procedurally build cities. To use one, simply select one of the filters, then fill in the given parameters however you wish. 
