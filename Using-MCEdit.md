@@ -1,1 +1,1 @@
-This page will be all about how to use MCEdit
+After opening MCEdit, you will be taken to the main menu screen.![](https://www.howtogeek.com/wp-content/uploads/2015/12/MCEdit___Unified_v1_5_0_0_for_Minecraft_1_8_1_9-2-650x312.jpg)
