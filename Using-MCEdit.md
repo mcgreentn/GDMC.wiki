@@ -29,4 +29,4 @@ Allows you to rapidly place blocks in the world. Using the fill function allows 
 Clones the selected chunk. You can place it by using paste.
 
 ### 4. [Filters](https://github.com/mcgreentn/MCAI/wiki/Filters):
-These are covered more in detail on the Filters wiki page. These custom-made scripts allow us to run code on top of the Minecraft world to do a variety of things, like rapidly build forests, carve out oceans, or procedurally build cities. To use one, simply select one of the filters, then fill in the given parameters however you wish. 
+These are covered more in detail on the [Filters wiki page](https://github.com/mcgreentn/MCAI/wiki/Filters). These custom-made scripts allow us to run code on top of the Minecraft world to do a variety of things, like rapidly build forests, carve out oceans, or procedurally build cities. To use one, simply select one of the filters, then fill in the given parameters however you wish. 
