@@ -4,7 +4,7 @@
 A filter file is just a python file placed within the stock-filters folder contained within the root directory of this repo. It has two main requirements, which are described in the following two sections.
 
 ## User Input
-Filters can take user input (which can be any kind of object) if they contain an **input dictionary**. It should look somewhat like this:
+Filters can take user input (which can be any kind of object) if they contain an **input dictionary**. It should look somewhat like this example:
 
 - `inputs = (
 		("Name_Of_Filter", "label"),
@@ -13,7 +13,7 @@ Filters can take user input (which can be any kind of object) if they contain an
 		("Chance", 10),
 )`
 
-The first entry in the inputs dictionary is just a label, which will be displayed in MCEdit at the top of the filter UI. The 'Material1' entry will allow the user to specify a type of material, with the default being alphaMaterials.StoneBricks. The third entry allows the user to specify an integer value with a default of 10, a minimum of 1, and a maximum of 100. The fourth and final entry is simply an integer input with no restrictions.
+In this example, the first entry in the inputs dictionary is just a label, which will be displayed in MCEdit at the top of the filter UI. The 'Material1' entry will allow the user to specify a type of material, with the default being alphaMaterials.StoneBricks. The third entry allows the user to specify an integer value with a default of 10, a minimum of 1, and a maximum of 100. The fourth and final entry is simply an integer input with no restrictions.
 
 ## The Perform Function
 All filters must have a **perform function**, which is called anytime the filter is called in MCEdit. You can pretty much do anything you want in this function including but not limited to: calling other functions, File I/O, training, testing, building/destroying, evolving, overthrowing governments, etc. The perform function takes three parameters and looks like this:
