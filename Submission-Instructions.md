@@ -1,7 +1,7 @@
-``## Format
+## Format
 We will accept submission in two formats:
-MCEdit filter: a singlePython filter file, which will be placed in the filters folder and run from within MCEdit.
-Standalone submission: a ZIP file, containing an executable file and any required libraries (for any programming language). The ZIP file will be extracted to a folder together with the map file to be edited and an instructions.txt file.
+- MCEdit filter: a singlePython filter file, which will be placed in the filters folder and run from within MCEdit.
+- Standalone submission: a ZIP file, containing an executable file and any required libraries (for any programming language). The ZIP file will be extracted to a folder together with the map folder to be edited and an 'instructions.csv' file.
 
 ## Testing
 All python submissions will be evaluated within standard Anaconda environment, plus the following supported libraries:
@@ -18,6 +18,6 @@ For the standalone submission, your code is expected to read the instructions.cs
 
 Any part of the settlement that is generated outside this bounding box will not be considered. You can assume x1 < x2, y1 < y2 and z1 < z2
 
-An example instructions file looks like this:
+An example instructions.csv file looks like this:
 
 `TestMap1,GeneratedMap1,0,0,0,128,256,128`
