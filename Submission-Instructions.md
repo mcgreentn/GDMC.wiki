@@ -19,4 +19,5 @@ For the standalone submission, your code is expected to read the instructions.cs
 Any part of the settlement that is generated outside this bounding box will not be considered. You can assume x1 < x2, y1 < y2 and z1 < z2
 
 An example instructions file looks like this:
+
 `TestMap1,GeneratedMap1,0,0,0,128,256,128`
