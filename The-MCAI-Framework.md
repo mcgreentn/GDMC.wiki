@@ -10,22 +10,26 @@ The following section was written by Michael C. Green ([mcgreentn](https://githu
 The first thing you need to do is clone this repo to get the latest version of the MCAI Framework. This is an adapted version of the MCEdit-Unified repository [found here](https://github.com/Podshot/MCEdit-Unified), with some extra functionality we added in.
 
 To clone, use the recursive option of the clone command:
-`git clone --recursive https://github.com/mcgreentn/MCAI`
+`git clone --recursive https://github.com/mcgreentn/GDMC`
 
-After cloning to your computer, there are a few packages you will need to install. We recommend setting up and activating a [virtualenv](https://pypi.python.org/pypi/virtualenv), which will allow you to simplify development by creating an isolated and barebones Python environment. Anything you install while in virtualenv is active will not affect your system-wide Python installation. MCAI uses _**python 2.7**_, so you will need that version of python on your machine.Here's how to install and set up virtualenv:
+After cloning to your computer, there are a few packages you will need to install. We recommend setting up an Anaconda environment specifically for mcedit to run within. To learn how to install Anaconda, look here: [How To Get Anaconda](https://conda.io/docs/user-guide/install/index.html). 
 
-`cd MCAI`
+To run your anaconda environment, run:
+'source activate [name of environment]'
 
-`pip install virtualenv`
+To deactivate your environment, run:
+'source deactivate'
 
-`virtualenv --python=path/to/python27/file ENV`
+We support some additional packages, which you can choose to use and install. This includes:
+- keras (and tensorflow)
+- scipy
 
-`. ENV/bin/activate`
+To install these,:
+- 'conda install keras'
+- 'conda install scipy'
 
-(Note if you are on Windows, activate your new ENV by typing `ENV\Scripts\activate` instead!)
-
-## Installing packages
-You will need PyOpenGL, numpy, pygame, and pyyaml to run mcedit. Install them inside your virtualenv by running:
+## Installing More Packages
+You will also need PyOpenGL, numpy, pygame, pyyaml, pillow, and ftputil to run mcedit. Install them inside your conda by running:
 
 `pip install PyOpenGL`
 
