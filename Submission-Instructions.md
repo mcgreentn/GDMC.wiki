@@ -9,6 +9,7 @@ All python submissions will be evaluated within standard Anaconda environment, p
 - Keras (and therefore Tensorflow)
 - Scipy
 - Scikit-learn
+
 If you would like to use any other libraries, please notify us as soon as possible so we can decide whether to support it, in which case it will be added to the list. If we do support it, we will notify everyone on all available channels (Twitter, Discord, etc)
 
 ## NON-MCEDIT FILTER SUBMISSIONS ONLY
