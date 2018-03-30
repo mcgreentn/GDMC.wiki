@@ -23,10 +23,13 @@ To deactivate your environment, run:
 We support some additional packages, which you can choose to use and install. This includes:
 - keras (and tensorflow)
 - scipy
+- pytorch
 
 To install these,:
 - 'conda install keras'
 - 'conda install scipy'
+- 'conda install pytorch torchvision -c pytorch' 
+
 
 ## Installing More Packages
 You will also need PyOpenGL, numpy, pygame, pyyaml, pillow, and ftputil to run mcedit. Install them inside your conda by running:
