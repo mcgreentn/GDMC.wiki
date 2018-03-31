@@ -1,4 +1,4 @@
-- [The MCAI Framework](https://github.com/mcgreentn/MCAI/wiki/The-MCAI-Framework)
+- [The GDMC Framework](https://github.com/mcgreentn/MCAI/wiki/The-GDMC-Framework)
   - [MCEdit Overview](https://github.com/mcgreentn/MCAI/wiki/MCEdit-Overview)
     - [Using MCEdit](https://github.com/mcgreentn/MCAI/wiki/Using-MCEdit)
     - [Filters](https://github.com/mcgreentn/MCAI/wiki/Filters)
