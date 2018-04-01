@@ -13,7 +13,8 @@ To clone, use the recursive option of the clone command:
 `git clone --recursive https://github.com/mcgreentn/GDMC`
 
 After cloning to your computer, there are a few packages you will need to install. We recommend setting up an Anaconda environment specifically for mcedit to run within. To learn how to install Anaconda, look here: [How To Get Anaconda](https://conda.io/docs/user-guide/install/index.html). 
-_When creating a new environment for anaconda, make sure to use the `python=2.7` parameter. MCEdit and some of the required libraries only run in python 2.7_
+
+_When creating a new environment for anaconda, make sure to use the `python=2.7` parameter. MCEdit and some of the required libraries only run in python 2.7._
 
 To run your anaconda environment, run:
 'source activate [name of environment]'
