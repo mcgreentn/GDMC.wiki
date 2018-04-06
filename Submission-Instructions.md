@@ -24,4 +24,5 @@ Any part of the settlement that is generated outside this bounding box will not 
 An example instructions.csv file looks like this:
 
 `TestMap1,GeneratedMap1,0,0,0,128,256,128
+
 TestMap2,GeneratedMap2,-100,0,-57,28,256,95`
