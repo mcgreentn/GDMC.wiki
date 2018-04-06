@@ -1,7 +1,7 @@
 ## Format
 We will accept submission in two formats:
-- MCEdit filter: a singlePython filter file, which will be placed in the filters folder and run from within MCEdit.
-- Standalone submission: a ZIP file, containing an executable file and any required libraries (for any programming language). The ZIP file will be extracted to a folder together with the map folder to be edited and an 'instructions.csv' file.
+- MCEdit filter: a ZIP file, which contains a python filter file, complete with a filter "perform function", and optionally, any other required files necessary for your code (data files, etc). This will be unzipped into the filters folder and run from within MCEdit. The perform function should contain the code that builds the settlement for the map and within the coordinates specified as parameters in the perform function. The coordinates give the corner of a bounding box, the settlement should be built within that bounding box. 
+- Standalone submission: a ZIP file, containing an executable file and any required libraries (for any programming language). The ZIP file will be extracted to a folder together with the map file to be edited and an instructions.txt file. The file instructions.txt specifies the maps the settlements should be built on and the coordinates within which the settlement should be constructed. The file also provides filenames for saving the maps with the constructed settlements. 
 
 ## Testing
 All python submissions will be evaluated within standard Anaconda environment, plus the following supported libraries:
