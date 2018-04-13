@@ -1,4 +1,4 @@
-Welcome to the MCAI wiki! This has everything you need to know to create a competitor in any MCAI competition tracks.
+Welcome to the MCAI wiki! This has everything you need to know to create a competitor in any MCAI competition tracks. Discord channel [here] (https://discordapp.com/invite/ueaxuXj).
 ## Table of Contents:
 - [The GDMC Framework](https://github.com/mcgreentn/MCAI/wiki/The-GDMC-Framework)
   - [MCEdit Overview](https://github.com/mcgreentn/MCAI/wiki/MCEdit-Overview)
