@@ -12,7 +12,7 @@ The first thing you need to do is clone this repo to get the latest version of t
 To clone, use the recursive option of the clone command:
 `git clone --recursive https://github.com/mcgreentn/GDMC`
 
-After cloning to your computer, there are a few packages you will need to install. We recommend setting up an Anaconda environment specifically for mcedit to run within. To learn how to install Anaconda, look here: [How To Get Anaconda](https://conda.io/docs/user-guide/install/index.html). 
+After cloning to your computer, there are a few packages you will need to install. We recommend setting up an Anaconda environment specifically for mcedit to run within. To learn how to install Anaconda, look here: [How To Get Anaconda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html). 
 
 _When creating a new environment for anaconda, make sure to use the `python=2.7` parameter. MCEdit and some of the required libraries only run in python 2.7._
 Here is an example of creating a new anaconda environment:
