@@ -5,6 +5,10 @@ If you are interested in participating, check out the section titled [MCEdit Ove
 
 If you want to learn how to make an MCEdit filter (which you submit to the competition for judging), head on over to our [Creating a Filter for MCEdit](https://github.com/mcgreentn/MCAI/wiki/Creating-a-Filter-for-MCEdit) section, which will teach you the basics of MCEdit filters.
 
+
+# PLEASE NOTE: 
+### We are slowly moving over to a new wiki site. Overtime, the information in this wiki may become obsolete. If you need assistance setting up the framework, please don't hesitate to ask in the [discord channel](https://discord.gg/48GMnQRt)
+
 The following section was written by Michael C. Green ([mcgreentn](https://github.com/mcgreentn)) which will help everyone set up the framework on their personal machine.
 ## First steps
 The first thing you need to do is clone this repo to get the latest version of the MCAI Framework. This is an adapted version of the MCEdit-Unified repository [found here](https://github.com/Podshot/MCEdit-Unified), with some extra functionality we added in.
@@ -54,7 +58,7 @@ You will also need PyOpenGL, numpy, pygame, pyyaml, pillow, and ftputil to run m
 
 `pip install pillow`
 
-`pip install ftputil`
+`pip install ftputil==3.4`
 
 _From the official mcedit wiki page:_
 "Ubuntu Linux users can install the following packages via apt-get to grab all the dependencies easily and install them into the system python. This also downloads all libraries required to build these modules using pip install
